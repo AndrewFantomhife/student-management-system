@@ -43,7 +43,7 @@ class Program
 
     static int Sum(int a, int b) { return a + b; }
 
-
+    static int Max(int a, int b) { return a > b ? a : b; }
 
 
     // Задача 1: Найти столбец с наибольшей и наименьшей суммой элементов. Вывести на печать найденные столбцы и суммы их элементов.
